@@ -1,0 +1,78 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Pol",
+      "pin": "3232",
+      "avatar": "P"
+    },
+    {
+      "id": "u2",
+      "name": "Ato",
+      "pin": "3233",
+      "avatar": "A"
+    },
+    {
+      "id": "u3",
+      "name": "Mifer",
+      "pin": "1999",
+      "avatar": "M"
+    }
+  ],
+  "games": [
+    {
+      "id": "c1bab957-2fea-4a9d-9ad1-54cb08176f0e",
+      "url": "https://store.steampowered.com/app/548430/Deep_Rock_Galactic/",
+      "title": "Deep Rock Galactic",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/521a61028b6566fa09f3c5fb7d62b52d9d804a47/capsule_616x353_alt_assets_20.jpg?t=1771337816",
+      "description": "Deep Rock Galactic is a 1-4 player co-op FPS featuring dwarven space miners, procedurally-generated destructible environments, and endless hordes of alien monsters. Explore cave systems, mine for minerals, and work together to survive!",
+      "reviewSummary": "Extremadamente positivas",
+      "reviewCount": "",
+      "genres": [
+        "Dwarf",
+        "Co-op",
+        "PvE"
+      ],
+      "addedBy": "u1",
+      "votes": [],
+      "status": "proposed",
+      "createdAt": "2026-02-28T15:38:34.874Z"
+    },
+    {
+      "id": "2566161f-2c40-4dfa-9742-bc59bc34f178",
+      "url": "https://store.steampowered.com/app/427520/Factorio/",
+      "title": "Factorio",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/capsule_616x353.jpg?t=1763986204",
+      "description": "Factorio is a game about building and creating automated factories to produce items of increasing complexity, within an infinite 2D world. Use your imagination to design your factory, combine simple elements into ingenious structures, and finally protect it from the creatures who don't really like you.",
+      "reviewSummary": "Extremadamente positivas",
+      "reviewCount": "",
+      "genres": [
+        "Automation",
+        "Base Building",
+        "Resource Management"
+      ],
+      "addedBy": "u1",
+      "votes": [],
+      "status": "proposed",
+      "createdAt": "2026-02-28T15:38:56.566Z"
+    },
+    {
+      "id": "f3bd43ae-4f37-4a32-9f5c-4348067d6152",
+      "url": "https://store.steampowered.com/app/1911610/Windblown/?curator_clanid=32971341",
+      "title": "Windblown",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1911610/98bef28ff8cf3702ed9e7e4f501131f352a80093/capsule_616x353.jpg?t=1765357713",
+      "description": "Dash, dive and defy the Vortex. A lightning-fast, 1-3 player co-op roguelite from the crafters of Dead Cells, where every run is a leap into chaos. Absorb the powers of fallen warriors, rebuild their weapons, and WIPE THE FLOOR with anything that gets in the way of a perfect run. ",
+      "reviewSummary": "Muy positivas",
+      "reviewCount": "",
+      "genres": [
+        "Action Roguelike",
+        "Hack and Slash",
+        "Online Co-Op"
+      ],
+      "addedBy": "u1",
+      "votes": [],
+      "status": "proposed",
+      "createdAt": "2026-02-28T15:45:20.250Z"
+    }
+  ]
+}
